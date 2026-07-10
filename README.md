@@ -86,7 +86,3 @@ Medical Speech Transcription and Intent Dataset from Kaggle.
 - Deployment as a web application
 
 ---
-
-## Status
-
-Academic NLP project developed as part of coursework and currently being organized for further improvements and documentation.
